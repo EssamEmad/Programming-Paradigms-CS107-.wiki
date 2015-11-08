@@ -1,1 +1,1 @@
-The solution of the assignments of Stanford's Online course Programming Paradigms (CS107), instructed by Jerry Cain.
+The solution of the assignments of Stanford's Online course Programming Paradigms (CS107), instructed by Jerry Cain. (See WIKI for the assignments' description)
